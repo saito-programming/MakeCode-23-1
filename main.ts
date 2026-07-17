@@ -6,6 +6,3 @@ input.onButtonPressed(Button.B, function () {
 })
 let プレイヤー: game.LedSprite = null
 プレイヤー = game.createSprite(2, 2)
-basic.forever(function () {
-	
-})
